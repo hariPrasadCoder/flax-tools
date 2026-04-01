@@ -2,6 +2,8 @@
 
 import { useState, useRef, useCallback, useEffect } from "react";
 import { Upload, FileText, X, Loader2, RefreshCw, Copy, Check, Share2, Send } from "lucide-react";
+import FlaxNav from "@/components/FlaxNav";
+import FlaxFooter from "@/components/FlaxFooter";
 
 type Stage = "upload" | "loading" | "result" | "error";
 
@@ -440,7 +442,7 @@ export default function MeetingVizPage() {
         <div style={{ position: "sticky", top: 0, zIndex: 50, padding: "14px 20px", display: "flex", justifyContent: "center" }}>
           <nav className="nav-pill" style={{ maxWidth: 1060, width: "100%" }}>
             {/* Logo */}
-            <a href="/" style={{ display: "flex", alignItems: "center", gap: 8, textDecoration: "none", flex: 1 }}>
+            <a href="https://joinflax.com" target="_blank" rel="noopener noreferrer" style={{ display: "flex", alignItems: "center", gap: 8, textDecoration: "none", flex: 1 }}>
               <img src="/logo.svg" alt="Flax" style={{ width: 26, height: 26, borderRadius: 7 }} />
               <span style={{ fontFamily: "'Merriweather', serif", fontWeight: 900, fontSize: "1.1rem", letterSpacing: "-0.02em", color: "#fff" }}>Flax</span>
             </a>
@@ -587,6 +589,7 @@ export default function MeetingVizPage() {
                 Every dashboard gets a shareable link · No login required
               </p>
             </div>
+            <FlaxFooter />
           </main>
         )}
 
